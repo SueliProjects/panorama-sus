@@ -183,9 +183,3 @@ Pré-requisitos: Python, SQL Server Express, driver ODBC para SQL Server e Power
 4. Configure a conexão com o SQL Server. No ambiente original, foi utilizado o servidor `localhost\SQLEXPRESS` e o banco `Panorama_SUS`.
 5. Execute o script 21 para a carga inicial, em um banco preparado para receber os dados. Confira a estrutura e as restrições com as consultas SQL do projeto. Antes de repetir uma carga em um banco existente, verifique o comportamento do script e faça um backup.
 6. Abra o relatório `Panorama_SUS.pbix` no Power BI Desktop. Caso utilize outro servidor ou banco, ajuste a configuração da fonte de dados e atualize o relatório.
-
-## Sobre o projeto
-
-Projeto autoral de portfólio em análise de dados, desenvolvido por **Sueli Silva**, estudante de Engenharia de Software.
-
-O objetivo é demonstrar competências em tratamento de dados, SQL, modelagem dimensional, DAX, visualização, análise de indicadores e documentação técnica, utilizando dados públicos de relevância social.
