@@ -1,10 +1,14 @@
-﻿# Panorama do SUS | Análise de Dados Hospitalares
+# Panorama do SUS | Análise de Dados Hospitalares
 
 **Brasil · 2017–2025 · Python · SQL Server · Power BI**
 
 Projeto de análise de dados públicos sobre a produção hospitalar do Sistema Único de Saúde (SUS). O objetivo é transformar dados dispersos em uma visão integrada sobre internações, mortalidade, infraestrutura, valores hospitalares e perfil dos atendimentos no Brasil.
 
 O projeto percorre o fluxo completo de dados: extração, tratamento, integração, validação, modelagem relacional e construção de um dashboard interativo.
+
+![Panorama Nacional — visão de internações, óbitos, valor hospitalar e mortalidade de 2017 a 2025](imagens/panorama_nacional.png)
+
+*Panorama Nacional — visão consolidada de 2017 a 2025.*
 
 ## Principais indicadores
 
@@ -40,6 +44,21 @@ O relatório Power BI é dividido em quatro páginas, com identidade visual padr
 
 Na página financeira, os gráficos históricos mantêm a série completa de 2017 a 2025 para contextualizar o ano selecionado nos demais indicadores.
 
+### Desigualdades Regionais — 2025
+
+![Desigualdades Regionais — mapa de leitos por habitante, internações por região, dispersão e ranking estadual](imagens/desigualdades_regionais.png)
+
+### Panorama Financeiro — 2025
+
+![Panorama Financeiro — valores hospitalares, séries históricas e principais procedimentos](imagens/panorama_financeiro.png)
+
+### Perfil das Internações — 2025
+
+![Perfil das Internações — faixa etária, sexo, caráter do atendimento e principais capítulos CID-10](imagens/perfil_internacoes.png)
+
+As imagens são exportações estáticas do relatório. O arquivo interativo [Panorama_SUS.pbix](power_bi/Panorama_SUS.pbix) permite explorar outros anos e percorrer todos os itens dos gráficos com rolagem.
+
+
 ## Principais achados
 
 - **Impacto observado em 2020:** as internações caíram 13,57% em comparação com 2019. A taxa de mortalidade hospitalar atingiu aproximadamente 6,6% em 2021, o maior valor da série.
@@ -69,7 +88,7 @@ flowchart LR
 | Excel | Consolidação das extrações públicas em 18 abas |
 | Python (pandas, openpyxl) | Limpeza, padronização, integração e validação |
 | SQL Server Express / SQL | Persistência, consultas, chaves e integridade relacional |
-| pyodbc | Conexão entre Python e SQL Server |
+| SQLAlchemy / pyodbc | Conexão e carga de dados entre Python e SQL Server |
 | Power BI Desktop / DAX | Modelo analítico, medidas, filtros e visualizações |
 
 ### Pipeline de tratamento
@@ -170,4 +189,3 @@ Pré-requisitos: Python, SQL Server Express, driver ODBC para SQL Server e Power
 Projeto autoral de portfólio em análise de dados, desenvolvido por **Sueli Silva**, estudante de Engenharia de Software.
 
 O objetivo é demonstrar competências em tratamento de dados, SQL, modelagem dimensional, DAX, visualização, análise de indicadores e documentação técnica, utilizando dados públicos de relevância social.
-
